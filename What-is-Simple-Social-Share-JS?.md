@@ -1,1 +1,0 @@
-Simple Social Share JS is a small and simple plugin for website that allows user/visitor to share website pages over social networks. It create sharing URL/Links only and doesn't load any third party script.
